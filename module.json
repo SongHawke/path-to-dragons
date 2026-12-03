@@ -1,7 +1,7 @@
 {
   "id": "path-to-dragons",
   "title": "Path to Dragons",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -69,6 +69,18 @@
       "label": "Diários",
       "path": "packs/diarios",
       "type": "JournalEntry",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "item",
+      "label": "Itens",
+      "path": "packs/item",
+      "type": "Item",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -89,7 +101,8 @@
         "classes",
         "magias",
         "divindades",
-        "diarios"
+        "diarios",
+        "item"
       ],
       "color": null,
       "folders": []
